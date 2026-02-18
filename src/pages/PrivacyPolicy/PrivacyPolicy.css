@@ -1,0 +1,21 @@
+
+/* .Privacy-policy-section {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+} */
+
+.card {
+    border: none;
+}
+
+/* .card-body {
+    padding: 40px;
+} */
+h1.card-title{
+    font-size: 50px;
+    margin-bottom: 5%;
+    color: #E32227;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    letter-spacing: 2px;
+    animation: fadeInBounce 2s ease-in-out;
+}

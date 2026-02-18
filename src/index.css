@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Homenaje&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", serif;
+  scroll-behavior: smooth;
+
+}
+body{
+  min-height: 100vh;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+.app{
+  width: 97%;
+  margin: auto;
+}
+@keyframes fadeIn {
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 1;
+  }
+  
+}
+@media (max-width:750px){
+  
+}
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff; /* Black Track */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7a0b0b, #c21515, #ff1e1e);
+  border-radius: 10px;
+  transition: background 0.5s ease-in-out, box-shadow 0.3s ease-in-out;
+ 
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ff1e1e, #c21515, #7a0b0b);
+  box-shadow: 0 0 10px rgba(255, 30, 30, 0.8); /* Red Glow */
+}

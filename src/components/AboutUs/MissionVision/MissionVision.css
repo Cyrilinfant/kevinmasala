@@ -1,0 +1,130 @@
+.mission-side, 
+.vision-side {
+padding: 20px 20px;
+margin: 35px auto !important;
+width: 40% !important;
+background: #eecf1a;
+border-radius: 1rem 1rem 6rem 6rem; 
+color: #2a2a2a; /* Dark text */
+font-weight: bold;
+font-size: 17px;
+text-align: center;
+position: relative;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+overflow: hidden;
+transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission-side::before,
+.vision-side::before {
+content: "";
+position: absolute;
+top: 0;
+left: 50%;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.1); /* Semi-transparent black overlay */
+transform: translateX(-50%) translateY(-100%);
+transition: transform 0.4s ease, opacity 0.4s ease-out;
+border-radius: 20px;
+opacity: 0;
+}
+
+.mission-side::after,
+.vision-side::after {
+content: "";
+position: absolute;
+bottom: 0;
+left: 50%;
+width: 100%;
+height: 5px;
+background: #ffcc00; /* Yellow underline */
+transform: translateX(-50%) scaleX(0);
+transition: transform 0.4s ease, scaleX 0.4s ease, opacity 0.3s ease-in-out;
+border-radius: 4px;
+opacity: 0;
+}
+
+.mission-side:hover::before,
+.vision-side:hover::before {
+transform: translateX(-50%) translateY(0);
+opacity: 1;
+}
+
+.mission-side:hover::after,
+.vision-side:hover::after {
+transform: translateX(-50%) scaleX(1);
+opacity: 1;
+}
+
+.mission-side:hover, .vision-side:hover {
+background: #ffd700;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+transform: translateY(-8px) scale(1.05);
+}
+
+.mission-side span, 
+.vision-side span {
+position: relative;
+z-index: 1;
+}
+
+@keyframes glowPulse {
+0% {
+  box-shadow: 0 0 15px #ffcc00, 0 0 25px #ffcc00;
+}
+50% {
+  box-shadow: 0 0 35px #ffd700, 0 0 50px #ffd700;
+}
+100% {
+  box-shadow: 0 0 15px #ffcc00, 0 0 25px #ffcc00;
+}
+}
+
+/* New shadow expanding effect */
+@keyframes shadowExpand {
+0% {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+50% {
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+}
+100% {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+}
+
+.box-header {
+  margin-top: 36px;
+  font-family: math;
+  margin-right: 11px;
+  font-weight: 600;
+  font-size: 36px;
+}
+
+.box-img {
+  width: 65%;
+  background: #ffffff;
+  border: 1px solid white;
+  border-radius: 45px;
+}
+.box-content {
+font-family: math;
+margin-top: 17px;
+letter-spacing: 2px;
+color: #474f56;
+}
+@media screen and (max-width: 600px){
+  .mission-side, .vision-side {
+    padding: 17px 12px;
+    margin: 37px auto !important;
+    width: 80% !important;
+  }
+.box-header {
+  margin-top: 0px;
+}
+.box-img {
+  width: 55%;
+  
+}
+}
